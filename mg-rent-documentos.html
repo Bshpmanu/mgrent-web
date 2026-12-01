@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MG Rent · Sube tus documentos</title>
+<meta name="description" content="Sube los documentos de tu póliza o asunto de MG Rent.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta property="og:title" content="MG Rent · Sube tus documentos">
+<meta property="og:description" content="Sube los documentos de tu póliza o asunto de MG Rent.">
+<meta property="og:image" content="assets/logo-mgrent-520.png">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="mgsite">
+<header class="head mghead"><div class="wrap"><a class="brand mgbrand" href="index.html"><img src="assets/logo-mgrent-520.png" alt="MG Rent"></a><nav class="nav" aria-label="Principal"><a href="index.html#servicios">Servicios</a><a href="index.html#cotizar">Precios</a><a href="index.html#zonas">Cobertura</a><a href="index.html#litigio">Litigio</a><a href="index.html#preguntas">Preguntas</a><a href="index.html#mgcontacto">Contacto</a><a href="aviso-de-privacidad.html">Aviso de privacidad</a><a class="mra" href="https://www.moralesrossbach.com/">Morales Rossbach ↗</a></nav></div></header>
+
+<main class="mgpage">
+<section class="pagehead band"><div class="wrap doc">
+<img src="assets/logo-mgrent-520.png" alt="MG Rent">
+<h1>Sube tus documentos</h1>
+<p class="lead">Llegan directo a tu expediente en el despacho. Solo los ve el equipo que lleva tu asunto.</p>
+</div></section>
+<section class="band"><div class="wrap doc portal">
+<form id="fDocs" novalidate>
+<div class="two-in"><div><label for="dFolio">Folio</label><input id="dFolio" autocomplete="off" placeholder="MG-261130-ABCD" maxlength="20"></div>
+<div><label for="dClave">Clave</label><input id="dClave" autocomplete="off" maxlength="12"></div></div>
+<label for="dNombre">Tu nombre</label><input id="dNombre" autocomplete="name" maxlength="120">
+<ul class="uploads"><li><label for="f-escritura"><b>Escritura o título de propiedad</b><span class="fname" id="n-escritura">Ningún archivo</span></label><input id="f-escritura" type="file" data-tipo="Escritura o título de propiedad" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.webp,.doc,.docx,.xls,.xlsx"></li><li><label for="f-identificacion"><b>Identificación oficial</b><span class="fname" id="n-identificacion">Ningún archivo</span></label><input id="f-identificacion" type="file" data-tipo="Identificación oficial" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.webp,.doc,.docx,.xls,.xlsx"></li><li><label for="f-predial"><b>Boleta predial</b><span class="fname" id="n-predial">Ningún archivo</span></label><input id="f-predial" type="file" data-tipo="Boleta predial" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.webp,.doc,.docx,.xls,.xlsx"></li><li><label for="f-inquilino"><b>Documentos del inquilino</b><span class="fname" id="n-inquilino">Ningún archivo</span></label><input id="f-inquilino" type="file" data-tipo="Documentos del inquilino" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.webp,.doc,.docx,.xls,.xlsx"></li><li><label for="f-otros"><b>Otros documentos</b><span class="fname" id="n-otros">Ningún archivo</span></label><input id="f-otros" type="file" data-tipo="Otros documentos" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.webp,.doc,.docx,.xls,.xlsx"></li></ul>
+<label for="dNota">¿Algo que debamos saber? (opcional)</label><textarea id="dNota" rows="3" maxlength="1000"></textarea>
+<label class="acepto"><input type="checkbox" class="gate-ok" id="dAcepto"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> y autorizo el tratamiento de los datos de estos documentos para mi asunto.</span></label>
+<p class="err" id="dErr" hidden></p>
+<div class="bar" id="dBar" hidden><span id="dProg"></span></div>
+<button class="btn dark" type="submit" id="dEnviar" data-gate disabled>Enviar documentos</button>
+<p class="note">PDF, fotos (JPG, PNG, HEIC), Word o Excel. Hasta 10 archivos por envío y 15 MB por archivo. Si son más, envíalos en varias tandas.</p>
+</form>
+<div id="dListo" hidden>
+<h2>Recibimos tus documentos</h2>
+<ul id="dLista"></ul>
+<p>Te escribimos si falta algo. Puedes volver a esta página con el mismo folio y clave para enviar más.</p>
+</div>
+</div></section>
+</main>
+<script src="assets/sitio.js" defer></script>
+<script src="assets/mg-portal.js" defer></script>
+<footer class="foot band"><div class="wrap"><span>© 2026 MG Rent, área de arrendamientos de <a href="https://www.moralesrossbach.com/">Morales Rossbach</a>. Servicios prestados por Neyra Fernandez Vega Asociados, S.C.</span><span><a href="aviso-de-privacidad.html">Aviso de privacidad</a> · <a href="index.html#mgcontacto">Contacto</a></span></div></footer>
+</body>
+</html>
