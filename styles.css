@@ -646,3 +646,65 @@ body.mgsite{background:#F2F4F5}
 #tabRangos td:first-child{white-space:nowrap}
 .mgsite .tbl td{color:#1C2A31}
 @media(max-width:600px){.mgsite .tbl{font-size:13.5px}.mgsite .tbl th,.mgsite .tbl td{padding:9px 10px}}
+
+/* MG · barra hacia Morales Rossbach */
+.mrbar{background:#1A272D;color:#C6D3D8;font-size:13.5px;line-height:1.35}
+.mrbar .wrap{display:flex;align-items:center;justify-content:center;gap:6px 10px;flex-wrap:wrap;padding-block:9px;text-align:center}
+.mrbar a{display:inline-flex;align-items:center;gap:7px;color:#F4F7F8;font-weight:600;text-decoration:none;border-bottom:1px solid #B9893A;padding-bottom:1px}
+.mrbar a:hover{color:#D9AA5E}
+.mrbar img{width:20px;height:20px;object-fit:contain;background:#fff;border-radius:3px;padding:1px}
+.mgsite .mghero .lead{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+/* MG · WhatsApp visible sobre fondos oscuros y claros */
+.mgsite .waf{--waf-bg:#128C4A;--waf-ink:#fff}
+.mgsite .waf-btn{box-shadow:0 0 0 2px #fff,0 8px 22px rgba(0,0,0,.28)}
+.mgsite .waf-btn:hover{filter:none;background:#0E7A3F}
+/* MG · Cómo funciona: diagrama con ilustraciones */
+.mgsite .howflow .wrap{display:block}
+.flow{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.flow li{position:relative;min-width:0;text-align:center;color:#2b3a41;font-size:15px;line-height:1.55}
+.flow li p{margin:0;text-align:center;hyphens:manual;-webkit-hyphens:manual}
+.flow li b{display:block;margin:0 0 6px;color:#24353D;font-family:Jost,sans-serif;font-weight:600;font-size:19px}
+.flow .fig{position:relative;width:136px;height:136px;margin:0 auto 16px;border-radius:50%;background:#fff;border:1px solid #DCE3E6;box-shadow:0 10px 26px rgba(36,53,61,.10);display:grid;place-items:center}
+.flow .fig svg{width:112px;height:112px}
+.flow .fn{position:absolute;top:2px;right:2px;width:34px;height:34px;border-radius:50%;background:#B9893A;color:#fff;font:600 16px/34px Jost,sans-serif;text-align:center;box-shadow:0 0 0 3px #fff}
+.flow li:not(:last-child)::after{content:"";position:absolute;top:68px;left:calc(50% + 80px);width:calc(100% + 28px - 172px);border-top:2px dashed #B9893A}
+.flow li:not(:last-child)::before{content:"";position:absolute;top:63px;left:calc(150% + 28px - 92px);border:6px solid transparent;border-left:9px solid #B9893A;border-right:0}
+.flow svg .bg{fill:#EAF0F2}
+.flow svg .ln,.flow svg .ln2,.flow svg .card,.flow svg .lens,.flow svg .hand,.flow svg .chk,.flow svg .sig{fill:none;stroke:#24353D;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.flow svg .card{fill:#fff}
+.flow svg .ln2{stroke-width:2.4;stroke:#7D9099}
+.flow svg .lens{fill:rgba(255,255,255,.75);stroke-width:4}
+.flow svg .hand{stroke-width:7}
+.flow svg .chk,.flow svg .sig{stroke:#B9893A;stroke-width:3.5}
+.flow svg .coin{fill:#B9893A}
+.flow svg .coint,.flow svg .calt{fill:#fff;font:700 13px Jost,sans-serif}
+.flow svg .coint{font-size:15px}
+.flow svg .pen{fill:#24353D}
+.flow svg .nib{fill:#B9893A}
+.flow svg .shield{fill:#24353D}
+.flow svg .chkw{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.flow svg .cal{fill:#B9893A;stroke:#fff;stroke-width:2.5}
+.flow svg .calh{stroke:#fff;stroke-width:2.5}
+.flowbranch{margin-top:40px;display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:14px 26px;align-items:center;background:#24353D;color:#C6D3D8;border-radius:14px;padding:20px 26px}
+.flowbranch .fbk{margin:0;color:#D9AA5E;font:600 13px/1.3 Jost,sans-serif;letter-spacing:.06em;text-transform:uppercase;max-width:130px;text-align:left}
+.flowbranch .fbi{position:relative;display:flex;align-items:center;gap:12px;min-width:0;font-size:14px;line-height:1.4}
+.flowbranch .fbi b{display:block;color:#F4F7F8;font-size:15.5px}
+.flowbranch .fbi svg{flex:none;width:44px;height:44px}
+.flowbranch .fbi svg .w{fill:none;stroke:#F4F7F8;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.flowbranch .fbi svg .g{fill:none;stroke:#D9AA5E;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.flowbranch .fbi+.fbi::before{content:"→";position:absolute;left:-20px;color:#B9893A;font-weight:700}
+@media(max-width:1000px){.flowbranch{grid-template-columns:repeat(3,minmax(0,1fr))}.flowbranch .fbk{grid-column:1/-1;max-width:none}}
+@media(max-width:860px){
+.flow{grid-template-columns:minmax(0,1fr);gap:26px}
+.flow li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px;text-align:left;align-items:start}
+.flow li p{text-align:left}
+.flow .fig{grid-row:span 2;width:96px;height:96px;margin:0}
+.flow .fig svg{width:80px;height:80px}
+.flow .fn{width:28px;height:28px;font-size:14px;line-height:28px;top:-2px;right:-4px}
+.flow li b{margin-top:10px}
+.flow li:not(:last-child)::after{top:104px;left:47px;width:0;height:calc(100% - 104px + 12px);border-top:0;border-left:2px dashed #B9893A}
+.flow li:not(:last-child)::before{top:calc(100% + 10px);left:42px;border:6px solid transparent;border-top:9px solid #B9893A;border-bottom:0}
+.flowbranch{grid-template-columns:minmax(0,1fr);padding:20px}
+.flowbranch .fbi+.fbi::before{content:"↓";left:14px;top:-18px}
+.flowbranch .fbi+.fbi{margin-top:8px}
+}

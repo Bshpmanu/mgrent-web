@@ -376,9 +376,11 @@ def mg_header():
     items = [("#servicios", "Servicios"), ("#cotizar", "Precios"), ("#zonas", "Cobertura"), ("#litigio", "Litigio"),
              ("#preguntas", "Preguntas"), ("#mgcontacto", "Contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad")]
     links = "".join(f'<a href="index.html{h}">{t}</a>' if h.startswith("#") else f'<a href="{h}">{t}</a>' for h, t in items)
-    return ('<header class="head mghead"><div class="wrap">'
+    return ('<div class="mrbar"><div class="wrap"><span>MG Rent es el área de arrendamientos de</span>'
+            f'<a href="{MRA_URL}"><img src="assets/mr-mark.png" alt="">Morales Rossbach <span aria-hidden="true">→</span></a></div></div>\n'
+            '<header class="head mghead"><div class="wrap">'
             '<a class="brand mgbrand" href="index.html"><img src="assets/logo-mgrent-520.png" alt="MG Rent"></a>'
-            f'<nav class="nav" aria-label="Principal">{links}<a class="mra" href="{MRA_URL}">Morales Rossbach ↗</a></nav></div></header>\n')
+            f'<nav class="nav" aria-label="Principal">{links}</nav></div></header>\n')
 
 
 MG_FOOTER = (f'<footer class="foot band"><div class="wrap">'

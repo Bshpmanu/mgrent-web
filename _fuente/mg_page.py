@@ -104,18 +104,21 @@ def mg_body(contacto_despacho):
 <div class="grid3 svc">{serv}</div>
 </div></section>
 
-<section class="band howto" id="como"><div class="wrap">
-<div>
+<section class="band howto howflow" id="como"><div class="wrap">
 <h2>Cómo funciona la póliza</h2>
 <p class="lead">Es preventiva: se contrata al firmar el contrato, antes de cualquier conflicto.</p>
-<ol class="steps">
-<li><b>Solicitud</b>Nos compartes la dirección del inmueble, la renta mensual y los datos del inquilino que te interesa. Con la renta calculamos el precio.</li>
-<li><b>Investigación</b>Verificamos al inquilino y a su coarrendatario solidario. La investigación cuesta siempre $1,000.00 MXN y se paga por adelantado.</li>
-<li><b>Firma</b>Redactamos el contrato en tu favor y se firma por DocuSign o en persona. Nos entregas copia de tu escritura.</li>
-<li><b>Cobertura activa</b>Durante el contrato y treinta días más. Si el inquilino incumple, avísanos por correo dentro de los diez días naturales siguientes.</li>
+<ol class="flow">
+<li><figure class="fig"><span class="fn">1</span><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="56"/><path class="ln" d="M20 62 48 38 76 62"/><path class="ln" d="M27 56v32h42V56"/><path class="ln" d="M41 88V70h13v18"/><rect class="card" x="64" y="40" width="36" height="46" rx="4"/><path class="ln2" d="M71 52h22M71 60h22M71 68h14"/><circle class="coin" cx="94" cy="86" r="11"/><text class="coint" x="94" y="91" text-anchor="middle">$</text></svg></figure><b>Solicitud</b><p>Nos compartes la dirección del inmueble, la renta mensual y los datos del inquilino que te interesa. Con la renta calculamos el precio.</p></li>
+<li><figure class="fig"><span class="fn">2</span><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="56"/><rect class="card" x="18" y="32" width="62" height="44" rx="5"/><circle class="ln" cx="35" cy="49" r="7"/><path class="ln" d="M24 68c3-9 19-9 22 0"/><path class="ln2" d="M53 46h19M53 54h19M53 62h12"/><circle class="lens" cx="78" cy="74" r="17"/><path class="hand" d="M90 86l13 13"/><path class="chk" d="M70 74l6 6 10-11"/></svg></figure><b>Investigación</b><p>Verificamos al inquilino y a su coarrendatario solidario. La investigación cuesta siempre $1,000.00 MXN y se paga por adelantado.</p></li>
+<li><figure class="fig"><span class="fn">3</span><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="56"/><path class="card" d="M30 20h40l14 14v66H30z"/><path class="ln" d="M70 20v14h14"/><path class="ln2" d="M39 44h36M39 52h36M39 60h26"/><path class="sig" d="M39 82c5-12 9 5 14-3s6-9 9-1 5 4 11-3"/><path class="ln2" d="M39 89h38"/><g transform="rotate(38 92 56)"><rect class="pen" x="87" y="26" width="10" height="44" rx="3"/><path class="nib" d="M87 70h10l-5 11z"/></g></svg></figure><b>Firma</b><p>Redactamos el contrato en tu favor y se firma por DocuSign o en persona. Nos entregas copia de tu escritura.</p></li>
+<li><figure class="fig"><span class="fn">4</span><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="56"/><path class="shield" d="M56 18l30 11v27c0 21-13 34-30 41-17-7-30-20-30-41V29z"/><path class="chkw" d="M42 57l10 10 19-21"/><rect class="cal" x="76" y="72" width="32" height="30" rx="4"/><path class="calh" d="M76 81h32"/><text class="calt" x="92" y="97" text-anchor="middle">+30</text></svg></figure><b>Cobertura activa</b><p>Durante el contrato y treinta días más. Si el inquilino incumple, avísanos por correo dentro de los diez días naturales siguientes.</p></li>
 </ol>
+<div class="flowbranch" aria-label="Si el inquilino incumple">
+<p class="fbk">Si el inquilino incumple</p>
+<div class="fbi"><svg viewBox="0 0 48 48" aria-hidden="true"><rect class="w" x="6" y="12" width="36" height="25" rx="3"/><path class="w" d="M7 14l17 13 17-13"/></svg><span><b>Nos avisas</b>por correo, dentro de 10 días naturales</span></div>
+<div class="fbi"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="w" d="M10 8h20l8 8v24H10z"/><path class="w" d="M30 8v8h8"/><path class="g" d="M16 24h16M16 30h10"/><path class="g" d="M28 37l4 4 8-9"/></svg><span><b>Negociamos</b>la desocupación o el pago, con convenio por escrito</span></div>
+<div class="fbi"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="w" d="M24 8v30M14 40h20M10 14h28"/><path class="g" d="M10 14 5 26h10zM38 14l-5 12h10z"/><path class="g" d="M5 26c1 4 9 4 10 0M33 26c1 4 9 4 10 0"/></svg><span><b>Juicio y lanzamiento</b>los honorarios del litigio ya están cubiertos</span></div>
 </div>
-<img class="side" src="assets/mg-firma.jpg" alt="Pluma fuente sobre una hoja escrita a mano" loading="lazy">
 </div></section>
 
 <section class="mg band" id="incluye"><div class="wrap single">
