@@ -599,3 +599,12 @@ h3{font-weight:600;letter-spacing:-.01em}
 .mgsite{--slate:#155e75;--blue:#155e75;--blue-deep:#0e4a5c;--blue-soft:#e8f4f7;--panel:#f2f8fa;--line:#d3e5ea;--link:#0e6680}
 .mgsite .stats::before{background:linear-gradient(90deg,rgba(14,74,92,.94),rgba(21,94,117,.72))}
 .mgsite .calc{box-shadow:0 20px 44px rgba(21,94,117,.14)}
+/* Botones y fondos: todo en azul petróleo, blancos suaves y amarillo solo de acento */
+.mgsite .btn.solid,.mgsite .btn.dark,.mgsite .mghero .btn.solid{background:var(--blue);border-color:var(--blue);color:#fff}
+.mgsite .btn.solid:hover,.mgsite .btn.dark:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
+.mgsite .mghero .btn.ghost,.mgsite .btn.ghost,.mgsite .btn.ghost-dark{background:#fff;border:2px solid var(--blue);color:var(--blue)}
+.mgsite .mghero .btn.ghost:hover,.mgsite .btn.ghost:hover,.mgsite .btn.ghost-dark:hover{background:var(--blue-soft)}
+.mgsite .contact{background:var(--blue-soft)}
+.mgsite .tbl th{background:var(--blue);color:#fff}
+.mgsite a{color:var(--link)}
+.mgsite .btn{color:inherit}
