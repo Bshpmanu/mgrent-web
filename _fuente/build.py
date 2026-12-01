@@ -167,7 +167,7 @@ INDEX_BODY = f"""
 <section class="band team" id="equipo" style="padding-top:0"><div class="wrap">
 <h2>Equipo</h2>
 <p class="lead">Las personas que llevan tu asunto.</p>
-<div class="grid3 people four">
+<div class="grid3 people four five">
 <article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel<br>Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list">
 <li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa.</li>
 <li>Abogado general y miembro de consejos de administración de empresas de los sectores financiero, inmobiliario y de servicios.</li>
@@ -182,6 +182,8 @@ INDEX_BODY = f"""
 <article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto<br>Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza.</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública.</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009.</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación».</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia».</li><li>Derecho constitucional, amparo y argumentación jurídica.</li></ul></details></article>
 
 <article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio<br>Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR).</li><li>En proceso de certificación como Contador Público Certificado (CPC).</li><li>Asesor de proyectos de inversión y consorcios empresariales.</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales.</li></ul></details></article>
+
+<article><div class="pic ini" aria-hidden="true">FR</div><h3>Mtro. Fernando<br>Renoult</h3><p class="role">Servicios financieros</p><p class="tags"><span>Finanzas</span><span>Desarrollo inmobiliario</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Licenciado en Finanzas.</li><li>Maestro en Desarrollo Inmobiliario.</li><li>Análisis financiero y estructuración de proyectos inmobiliarios.</li></ul></details></article>
 </div>
 </div></section>
 

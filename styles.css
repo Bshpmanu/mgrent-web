@@ -549,3 +549,20 @@ h3{font-weight:600;letter-spacing:-.01em}
 .mghead .nav a.mra{color:var(--muted,#555)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .mghead .mgbrand img{filter:brightness(0) invert(1)!important}}
 :root[data-theme=dark] .mghead .mgbrand img{filter:brightness(0) invert(1)!important}
+/* Equipo de cinco: 5 columnas en pantalla ancha, 3 en intermedia */
+@media(min-width:1001px){
+  .grid3.four.five{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid3.four.five article:not(:nth-child(4n+1))::before{display:block}
+  .grid3.four.five article:nth-child(3n+1)::before{display:none}
+}
+@media(min-width:1180px){
+  .grid3.four.five{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:36px}
+  .grid3.four.five article::before{display:block!important;left:-18px}
+  .grid3.four.five article:first-child::before{display:none!important}
+  .grid3.four.five .tags span{white-space:normal}
+}
+.grid3.four.five article::before{content:"";position:absolute;top:0;bottom:0;left:-24px;border-left:1px solid var(--line)}
+@media(min-width:1001px) and (max-width:1179px){.grid3.four.five article:nth-child(3n+1)::before{display:none}.grid3.four.five article:not(:nth-child(3n+1))::before{display:block}}
+@media(max-width:1000px){.grid3.four.five article::before{display:none}.grid3.four.five article:nth-child(2n)::before{display:block}}
+@media(max-width:600px){.grid3.four.five article:nth-child(2n)::before{display:none}}
+@media(min-width:1180px){.grid3.four.five article::before{left:-18px}}
