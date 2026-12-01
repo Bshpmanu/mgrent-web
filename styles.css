@@ -597,3 +597,5 @@ h3{font-weight:600;letter-spacing:-.01em}
 @media(max-width:600px){.pub{padding:20px}}
 /* MG Rent: azul petróleo (tirando a verde) del primer diseño, con blanco y amarillo */
 .mgsite{--slate:#155e75;--blue:#155e75;--blue-deep:#0e4a5c;--blue-soft:#e8f4f7;--panel:#f2f8fa;--line:#d3e5ea;--link:#0e6680}
+.mgsite .stats::before{background:linear-gradient(90deg,rgba(14,74,92,.94),rgba(21,94,117,.72))}
+.mgsite .calc{box-shadow:0 20px 44px rgba(21,94,117,.14)}
