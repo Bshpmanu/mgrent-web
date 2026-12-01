@@ -608,3 +608,35 @@ h3{font-weight:600;letter-spacing:-.01em}
 .mgsite .tbl th{background:var(--blue);color:#fff}
 .mgsite a{color:var(--link)}
 .mgsite .btn{color:inherit}
+/* ===== MG Rent como en la referencia aprobada: pizarra (#24353D), papel claro y latón ===== */
+.mgsite{--blue:#24353D;--slate:#24353D;--blue-deep:#1A272D;--blue-soft:#EAF0F2;--panel:#F2F4F5;--line:#DCE3E6;--link:#24353D;--gold:#B9893A;--gold-soft:#F6EBD6;--laton:#B9893A;--laton-claro:#D9AA5E;--cream:#F2F4F5;--bg:#F2F4F5}
+body.mgsite{background:#F2F4F5}
+/* Portada en pizarra con la foto al fondo */
+.mgsite .mghero{background:#1A272D url(assets/mg-edificio.jpg) right 30%/auto 130% no-repeat;color:#F4F7F8}
+.mgsite .mghero::before{background:linear-gradient(90deg,#24353D 0%,rgba(36,53,61,.96) 45%,rgba(36,53,61,.4) 80%,rgba(36,53,61,.2) 100%)}
+.mgsite .mghero .mglogo{filter:brightness(0) invert(1)}
+.mgsite .mghero h1{color:#F4F7F8}
+.mgsite .mghero h1::after{background:var(--gold);height:3px;width:90px}
+.mgsite .mghero .copy::before{display:none}
+.mgsite .mghero .lead{color:#C6D3D8}
+.mgsite .mghero .facts{color:#C6D3D8}
+.mgsite .mghero .facts span::before{content:"◆ ";color:var(--laton-claro);font-size:10px}
+.mgsite .mghero .btn.solid{background:#F4F7F8;border-color:#F4F7F8;color:#24353D}
+.mgsite .mghero .btn.solid:hover{background:transparent;color:#F4F7F8}
+.mgsite .mghero .btn.ghost{background:transparent;border:2px solid #F4F7F8;color:#F4F7F8}
+.mgsite .mghero .btn.ghost:hover{background:#F4F7F8;color:#24353D}
+@media(max-width:760px){.mgsite .mghero{background-size:cover;background-position:70% center}.mgsite .mghero::before{background:linear-gradient(0deg,rgba(36,53,61,.97) 0%,rgba(36,53,61,.88) 60%,rgba(36,53,61,.65) 100%)}}
+/* Botones en píldora pizarra; el latón solo como acento */
+.mgsite .btn{border-radius:999px}
+.mgsite .btn.solid,.mgsite .btn.dark{background:#24353D;border:2px solid #24353D;color:#F4F7F8}
+.mgsite .btn.solid:hover,.mgsite .btn.dark:hover{background:transparent;color:#24353D}
+.mgsite .btn.ghost,.mgsite .btn.ghost-dark{background:transparent;border:2px solid #24353D;color:#24353D}
+.mgsite .btn.ghost:hover,.mgsite .btn.ghost-dark:hover{background:#24353D;color:#F4F7F8}
+.mgsite .tbl th{background:#24353D;color:#F4F7F8}
+.mgsite .tbl tr.on td{background:var(--gold-soft)}
+.mgsite .contact{background:#EAF0F2}
+.mgsite .subnav{border-bottom-color:var(--gold)}
+.mgsite .stats::before{background:linear-gradient(90deg,rgba(26,39,45,.95),rgba(36,53,61,.75))}
+.mgsite .calc{border-top:4px solid #24353D;box-shadow:0 18px 40px rgba(36,53,61,.10)}
+.mgsite .eyebrow{color:var(--laton-claro)}
+.mgsite .nav a{color:#4F5F66}.mgsite .nav a:hover{color:#1C2A31}
