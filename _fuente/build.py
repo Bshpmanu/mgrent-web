@@ -11,6 +11,8 @@ WA_NUM = "525530167165"
 WA_TXT = "+52 55 3016 7165"
 MAIL = "manuel.morales@moralesrossbach.com"
 YEAR = "2026"
+OG_BASE = "https://www.moralesrossbach.com/assets/"
+WA_FLOTANTE = f'<script src="assets/wa-flotante.js" data-wa="{WA_NUM}" defer></script>\n'
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -23,14 +25,15 @@ def head(title, desc):
             '<meta name="claude:viewport-fit-sides" content="cover">\n'
             f'<meta property="og:title" content="{title}">\n'
             f'<meta property="og:description" content="{desc}">\n'
-            '<meta property="og:image" content="assets/logo-mr-480.png">\n'
+            f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
+            '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
             f'{FONTS}\n<link rel="stylesheet" href="styles.css">\n')
 
 
 def header(current):
     items = [("index.html#areas", "Áreas", "areas"), ("index.html#sectores", "Sectores", "sectores"),
-             ("https://www.mgrent.mx/", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("index.html#equipo", "Equipo", "equipo"),
+             ("https://www.mgrent.mx/", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("index.html#equipo", "Equipo", "equipo"), ("publicaciones.html", "Publicaciones", "publicaciones"),
              ("index.html#como", "Cómo trabajamos", "como"), ("index.html#contacto", "Contacto", "contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad", "aviso")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for h, t, k in items)
     return ('<header class="head"><div class="wrap">'
@@ -278,11 +281,55 @@ AVISO_BODY = f"""
 </main>
 """
 
+# Publicaciones. Para agregar una obra, añade un elemento a la lista.
+#   tipo, titulo, meta (editorial, foro o fecha), resumen,
+#   enlaces: lista de (texto, url); lima: url de la ficha en Editorial Lima (None mientras no exista).
+PUBS = [
+    dict(tipo="Libro", titulo="La propiedad cultural", meta="Editorial Lima · Próximamente",
+         resumen="Estudio sobre la propiedad cultural, desarrollado a partir de la investigación doctoral del autor.",
+         enlaces=[], lima=None),
+    dict(tipo="Libro", titulo="Contratos de intermediación", meta="En preparación",
+         resumen="La comisión mercantil como figura base de la que derivan la agencia y la distribución, con un capítulo de derecho comparado.",
+         enlaces=[], lima=None),
+    dict(tipo="Conferencia", titulo="Ajustes al Código Nacional de Procedimientos Civiles y Familiares",
+         meta="Universidad Juárez Autónoma de Tabasco · 5 de noviembre de 2026",
+         resumen="Lagunas y antinomias del Código Nacional: divorcio unilateral, promociones en lengua indígena, conservación de actuaciones y audiencias orales en apelación.",
+         enlaces=[("Ver en YouTube", "https://www.youtube.com/@Bshpmanu")], lima=None),
+]
+
+
+def pubs_html():
+    out = []
+    for p in PUBS:
+        acciones = "".join(f'<a class="btn dark" href="{u}" target="_blank" rel="noopener">{t}</a>' for t, u in p["enlaces"])
+        if p["lima"]:
+            acciones += f'<a class="btn" href="{p["lima"]}" target="_blank" rel="noopener">Ver en Editorial Lima</a>'
+        elif p["tipo"] == "Libro":
+            acciones += '<span class="pub-prox">Próximamente en Editorial Lima</span>'
+        out.append(f'<article class="pub"><p class="pub-tipo">{p["tipo"]}</p><h2>{p["titulo"]}</h2>'
+                   f'<p class="pub-meta">{p["meta"]}</p><p>{p["resumen"]}</p>'
+                   + (f'<div class="pub-acc">{acciones}</div>' if acciones else '') + '</article>')
+    return "\n".join(out)
+
+
+PUBS_BODY = f"""<main>
+<section class="band"><div class="wrap pubs">
+<h1>Publicaciones</h1>
+<p class="lead">Libros, artículos y conferencias de Manuel Fernández Morales. Los libros publicados con Editorial Lima pueden adquirirse en su sitio.</p>
+<div class="pub-list">
+{pubs_html()}
+</div>
+</div></section>
+</main>
+"""
+
+
 PAGES = {
     "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en la Ciudad de México y el interior de la República: corporativo, litigio, inmobiliario, laboral, fiscal y marcas.", "", INDEX_BODY),
     "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
     "mg-rent-pago.html": ("MG Rent · Pago confirmado", "Confirmación del pago de tu póliza jurídica MG Rent.", "mg", pago_body()),
     "mg-rent-documentos.html": ("MG Rent · Sube tus documentos", "Sube los documentos de tu póliza o asunto de MG Rent.", "mg", docs_body()),
+    "publicaciones.html": ("Publicaciones · Morales Rossbach", "Libros, artículos y conferencias de Manuel Fernández Morales, abogado de Morales Rossbach.", "publicaciones", PUBS_BODY),
     "aviso-de-privacidad.html": ("Aviso de privacidad · Morales Rossbach", "Aviso de privacidad de Neyra Fernandez Vega Asociados, S.C. (Morales Rossbach).", "aviso", AVISO_BODY),
     "404.html": ("Página no encontrada · Morales Rossbach", "Página no encontrada.", "",
                  '<main><section class="band"><div class="wrap doc"><h1>No encontramos esta página</h1><p class="lead">Puede que la dirección haya cambiado.</p><a class="btn dark" href="index.html">Ir al inicio</a></div></section></main>'),
@@ -292,7 +339,7 @@ PAGES = {
 def full_doc(title, desc, cur, body):
     return ('<!doctype html>\n<html lang="es-MX">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-            + head(title, desc) + '</head>\n' + ("<body class=\"mgsite\">\n" if cur == "mg" else '<body>\n') + header(cur) + body + FOOTER + '</body>\n</html>\n')
+            + (head(title, desc).replace("og-mr-200.png", "og-mgrent-200.png") if cur == "mg" else head(title, desc)) + '</head>\n' + ("<body class=\"mgsite\">\n" if cur == "mg" else '<body>\n') + header(cur) + body + FOOTER + WA_FLOTANTE + '</body>\n</html>\n')
 
 
 def build():
@@ -341,10 +388,10 @@ MG_FOOTER = (f'<footer class="foot band"><div class="wrap">'
 
 
 def mg_doc(title, desc, body, extra_head=""):
-    h = head(title, desc).replace("assets/logo-mr-480.png", "assets/logo-mgrent-520.png")
+    h = head(title, desc).replace("og-mr-200.png", "og-mgrent-200.png")
     return ('<!doctype html>\n<html lang="es-MX">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-            + h + extra_head + '</head>\n<body class="mgsite">\n' + mg_header() + body + MG_FOOTER + '</body>\n</html>\n')
+            + h + extra_head + '</head>\n<body class="mgsite">\n' + mg_header() + body + MG_FOOTER + WA_FLOTANTE + '</body>\n</html>\n')
 
 
 def build_mg():
