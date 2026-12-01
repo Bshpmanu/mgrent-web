@@ -6,7 +6,7 @@ MG_MAIL = "manuel.morales@moralesrossbach.com"
 
 SERVICIOS = [
     ("Contrato de arrendamiento", "Redactado o revisado en tu favor, seas propietario o inquilino, y al día con la regulación de la Ciudad de México.",
-     ["Renta con bonificación por pago puntual e interés moratorio del 3 % mensual",
+     ["Interés moratorio del 3 % mensual",
       "Depósito en garantía de una mensualidad, más depósito por daños y servicios",
       "Coarrendatario solidario que responde con el inquilino desde la firma",
       "Inventario de entrega y causas de terminación claras"]),

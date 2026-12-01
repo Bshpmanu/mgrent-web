@@ -640,3 +640,9 @@ body.mgsite{background:#F2F4F5}
 .mgsite .calc{border-top:4px solid #24353D;box-shadow:0 18px 40px rgba(36,53,61,.10)}
 .mgsite .eyebrow{color:var(--laton-claro)}
 .mgsite .nav a{color:#4F5F66}.mgsite .nav a:hover{color:#1C2A31}
+/* Tablas (tabulador, zonas, litigio): sin cortes en celular, renglones en papel claro */
+.mgsite .tbl tbody tr:nth-child(even){background:#F6F8F9}
+.mgsite .tbl th,.mgsite .tbl .r{white-space:normal}
+#tabRangos td:first-child{white-space:nowrap}
+.mgsite .tbl td{color:#1C2A31}
+@media(max-width:600px){.mgsite .tbl{font-size:13.5px}.mgsite .tbl th,.mgsite .tbl td{padding:9px 10px}}
