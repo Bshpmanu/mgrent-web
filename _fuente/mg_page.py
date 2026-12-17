@@ -18,7 +18,7 @@ SERVICIOS = [
      ["Falta de pago, desocupación y daños", "Depósitos no devueltos y reparaciones"]),
     ("Renovaciones", "Al vencer el contrato preparamos la renovación con una póliza nueva. El inquilino no paga nada por renovar.",
      ["El costo lo cubre el propietario", "Es más fácil conservar a un buen inquilino"]),
-    ("Registro digital", "La iniciativa de Ley de Relaciones Inquilinarias y Rentas Justas prevé un registro digital de contratos. Si se aprueba, inscribimos el tuyo.",
+    ("Registro digital", "La Ley de Relaciones Inquilinarias y Rentas Justas, ya aprobada, prevé un registro digital de contratos. Cuando se publique y el registro opere, inscribimos el tuyo.",
      ["Los derechos que se causen son gasto del propietario"]),
 ]
 
