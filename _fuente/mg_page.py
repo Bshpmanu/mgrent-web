@@ -67,7 +67,7 @@ FAQ = [
     ("¿Garantizan el resultado del juicio?", "Ningún abogado puede garantizar una sentencia ni cuánto tarda un tribunal. Nos obligamos a llevar tu asunto con la diligencia de un despacho, desde la demanda hasta la ejecución."),
     ("¿Atienden a inquilinos?", "Sí: depósitos no devueltos, reparaciones que corresponden al arrendador, desalojos o cortes de servicios sin orden judicial y cobros contrarios al contrato o a la ley."),
     ("¿Atienden locales y oficinas?", "La póliza es para inmuebles de uso habitacional. Para locales y oficinas redactamos contratos y litigamos con una cotización por separado."),
-    ("¿Qué pasa con la Ley de Rentas Justas?", "Es una iniciativa de la Ciudad de México que aún no está vigente. Nuestro contrato ya está adaptado a lo que propone y, si se aprueba el registro digital, inscribimos tu contrato."),
+    ("¿Qué pasa con la Ley de Rentas Justas?", "El Congreso de la Ciudad de México la aprobó el 16 de diciembre de 2026, pero todavía no aplica: falta que se publique y, después, corren 180 días para que entre en vigor. Nuestros contratos nuevos ya siguen sus reglas y tu póliza sigue funcionando igual. Si tu contrato vence pronto, escríbenos antes de renovar."),
 ]
 
 
@@ -95,7 +95,7 @@ def mg_body(contacto_despacho):
 </div></section>
 
 <nav class="subnav" aria-label="En esta página"><div class="wrap">
-<a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#incluye">Qué incluye</a><a href="#saber">Lo que debes saber</a><a href="#cotizar">Precios</a><a href="#zonas">Cobertura</a><a href="#litigio">Litigio</a><a href="#preguntas">Preguntas</a><a href="#mgcontacto">Contacto</a>
+<a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#incluye">Qué incluye</a><a href="#saber">Lo que debes saber</a><a href="#ley">Nueva ley</a><a href="#cotizar">Precios</a><a href="#zonas">Cobertura</a><a href="#litigio">Litigio</a><a href="#preguntas">Preguntas</a><a href="#mgcontacto">Contacto</a>
 </div></nav>
 
 <section class="band" id="servicios"><div class="wrap">
@@ -136,6 +136,18 @@ def mg_body(contacto_despacho):
 <article><span class="k">3</span><h3>Escritura obligatoria</h3><p>Para demandar necesitamos copia de tu título de propiedad con datos del Registro Público.</p></article>
 <article><span class="k">4</span><h3>Pago único</h3><p>Se paga una vez, a la firma, más IVA. Cada renovación lleva una póliza nueva.</p></article>
 </div>
+</div></section>
+
+<section class="band" id="ley"><div class="wrap">
+<h2>La nueva ley de rentas y tu póliza</h2>
+<p class="lead">El Congreso de la Ciudad de México aprobó la Ley de Relaciones Inquilinarias y Rentas Justas, Razonables y Asequibles. Así te protegemos.</p>
+<div class="grid4 know">
+<article><span class="k">1</span><h3>Todavía no aplica</h3><p>Falta que se publique en la Gaceta Oficial; ya publicada, corren 180 días para que entre en vigor. Mientras, todo sigue igual.</p></article>
+<article><span class="k">2</span><h3>Contratos ya adaptados</h3><p>Los contratos nuevos siguen sus reglas: una sola garantía, sin cobros al inquilino y aumentos anuales hasta la inflación, para que no se caigan cuando la ley entre en vigor.</p></article>
+<article><span class="k">3</span><h3>Tu póliza sigue igual</h3><p>Si tienes una póliza vigente, sigue cubriendo un juicio completo si tu inquilino no paga o no entrega el inmueble.</p></article>
+<article><span class="k">4</span><h3>Registro de tu contrato</h3><p>Cuando opere el registro digital de la Ciudad de México, inscribimos tu contrato por ti.</p></article>
+</div>
+<p class="note">¿Tu contrato vence pronto? Escríbenos antes de renovar. Esta información es general; las reglas pueden ajustarse cuando se publique la ley y cada contrato se revisa en lo particular.</p>
 </div></section>
 
 <section class="band pricing" id="cotizar"><div class="wrap">
