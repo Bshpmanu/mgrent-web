@@ -7,7 +7,7 @@ MG_MAIL = "manuel.morales@moralesrossbach.com"
 SERVICIOS = [
     ("Contrato de arrendamiento", "Redactado o revisado en tu favor, seas propietario o inquilino, y al día con la regulación de la Ciudad de México.",
      ["Interés moratorio del 3 % mensual",
-      "Depósito en garantía de una mensualidad, más depósito por daños y servicios",
+      "Una sola garantía: depósito de una mensualidad, como pide la nueva ley",
       "Coarrendatario solidario que responde con el inquilino desde la firma",
       "Inventario de entrega y causas de terminación claras"]),
     ("Investigación del inquilino", "Antes de firmar verificamos la identidad del inquilino y de su coarrendatario, su capacidad de pago y sus referencias.",
@@ -39,22 +39,22 @@ INCLUYE = [
     "Sin comisión sobre las rentas que recuperemos.",
 ]
 
-TABULADOR = [("Hasta $5,000.00", "$3,000.00"), ("$5,000.01 a $10,000.00", "$3,500.00"), ("$10,000.01 a $15,000.00", "$4,000.00"),
-             ("$15,000.01 a $20,000.00", "$5,000.00"), ("$20,000.01 a $25,000.00", "$6,500.00"), ("$25,000.01 a $30,000.00", "$7,700.00"),
-             ("$30,000.01 a $35,000.00", "$9,000.00"), ("$35,000.01 a $40,000.00", "$10,500.00"), ("$40,000.01 a $45,000.00", "$12,000.00"),
-             ("$45,000.01 a $50,000.00", "$13,000.00"), ("$50,000.01 o más", "Bajo solicitud, mínimo 25 % de la renta")]
+TABULADOR = [("Hasta $5,000.00", "$3,500.00"), ("$5,000.01 a $10,000.00", "$4,000.00"), ("$10,000.01 a $15,000.00", "$4,600.00"),
+             ("$15,000.01 a $20,000.00", "$5,800.00"), ("$20,000.01 a $25,000.00", "$7,500.00"), ("$25,000.01 a $30,000.00", "$8,900.00"),
+             ("$30,000.01 a $35,000.00", "$10,400.00"), ("$35,000.01 a $40,000.00", "$12,100.00"), ("$40,000.01 a $45,000.00", "$13,800.00"),
+             ("$45,000.01 a $50,000.00", "$15,000.00"), ("$50,000.01 o más", "Bajo solicitud, mínimo 25 % de la renta")]
 
 ZONAS = [("A", "Ciudad de México", "Sin cargo"), ("B", "Estado de México, zona conurbada", "$1,200.00"),
          ("C", "Resto del Estado de México, Hidalgo, Puebla y Tlaxcala", "$3,000.00"), ("D", "Querétaro", "$5,500.00"),
          ("E", "Coahuila y Nuevo León", "$9,000.00"),
          ("F", "Baja California, Baja California Sur, Campeche, Chihuahua, Quintana Roo, Sonora y Yucatán", "$13,000.00")]
 
-LITIGIO = [("Revisión del caso y estrategia", "$2,500.00, abonable a los honorarios"),
-           ("Cobranza, negociación y convenio", "1 mes de renta, mínimo $8,000.00"),
-           ("Juicio en primera instancia, con conciliación y sentencia", "3 meses de renta, mínimo $40,000.00"),
-           ("Ejecución de sentencia y lanzamiento", "1 mes de renta, mínimo $12,000.00"),
-           ("Apelación, si se necesita", "1 mes de renta, mínimo $15,000.00"),
-           ("Amparo, si se necesita", "1 mes de renta, mínimo $18,000.00")]
+LITIGIO = [("Revisión del caso y estrategia", "$2,900.00, abonable a los honorarios"),
+           ("Cobranza, negociación y convenio", "1 mes de renta, mínimo $9,200.00"),
+           ("Juicio en primera instancia, con conciliación y sentencia", "3 meses de renta, mínimo $46,000.00"),
+           ("Ejecución de sentencia y lanzamiento", "1 mes de renta, mínimo $13,800.00"),
+           ("Apelación, si se necesita", "1 mes de renta, mínimo $17,500.00"),
+           ("Amparo, si se necesita", "1 mes de renta, mínimo $21,000.00")]
 
 FAQ = [
     ("¿La póliza cubre más de un juicio?", "No. Cubre los honorarios de un litigio derivado del incumplimiento del contrato: la demanda o la contestación, los recursos, el amparo relacionado y la ejecución, con el lanzamiento y el cobro de rentas, servicios y daños. Un segundo juicio, los juicios de terceros, la extinción de dominio y los procedimientos penales, fiscales o administrativos se cotizan aparte."),
@@ -203,7 +203,7 @@ def mg_body(contacto_despacho):
 <div class="box"><h3>Si eres inquilino</h3><ul class="list"><li>Depósito que no te devuelven</li><li>Reparaciones que le corresponden al arrendador</li><li>Desalojo o corte de servicios sin orden judicial</li><li>Aumentos o cobros contrarios al contrato o a la ley</li></ul></div>
 </div>
 <div class="tblwrap"><table class="tbl"><thead><tr><th>Etapa</th><th class="r">Honorarios, más IVA</th></tr></thead><tbody>{_rows(LITIGIO)}</tbody></table></div>
-<p class="note">¿Ya hay un juicio en curso? La revisión del expediente cuesta $5,000.00 y lo tomamos en la etapa en que esté. Los honorarios no incluyen los gastos del juicio; si eres propietario, necesitas tu título de propiedad.</p>
+<p class="note">¿Ya hay un juicio en curso? La revisión del expediente cuesta $5,800.00 y lo tomamos en la etapa en que esté. Los honorarios no incluyen los gastos del juicio; si eres propietario, necesitas tu título de propiedad.</p>
 </div>
 <div class="calc" aria-labelledby="litT">
 <h3 id="litT">Presupuesto estimado de litigio</h3>
@@ -250,7 +250,7 @@ def mg_body(contacto_despacho):
 </div>
 </div></section>
 </main>
-<script src="assets/mg-rent.js" defer></script>
+<script src="assets/mg-rent.js?v=2027a" defer></script>
 <script src="assets/sitio.js" defer></script>
 """
 

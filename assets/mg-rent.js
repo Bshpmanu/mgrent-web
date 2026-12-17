@@ -2,7 +2,7 @@
 (function () {
   var TEL = '525530167165';
   var API = 'https://mgrent-api.onrender.com';
-  var RANGOS = [[5000, 3000], [10000, 3500], [15000, 4000], [20000, 5000], [25000, 6500], [30000, 7700], [35000, 9000], [40000, 10500], [45000, 12000], [50000, 13000]];
+  var RANGOS = [[5000, 3500], [10000, 4000], [15000, 4600], [20000, 5800], [25000, 7500], [30000, 8900], [35000, 10400], [40000, 12100], [45000, 13800], [50000, 15000]];
   var ANTICIPO = 1000, IVA = 0.16;
   var $ = function (id) { return document.getElementById(id); };
   var mxn = function (v) { return '$' + v.toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
@@ -63,13 +63,13 @@
     document.querySelectorAll('#tabRangos tr').forEach(function (tr, k) { tr.classList.toggle('on', k === (i === -1 ? RANGOS.length : i)); });
   }
 
-  var ETAPAS = [['Revisión del caso y estrategia', 0, 2500], ['Cobranza, negociación y convenio', 1, 8000], ['Juicio en primera instancia', 3, 40000], ['Ejecución y lanzamiento', 1, 12000]];
-  var EXTRA = [['Apelación', 1, 15000], ['Amparo', 1, 18000]];
+  var ETAPAS = [['Revisión del caso y estrategia', 0, 2900], ['Cobranza, negociación y convenio', 1, 9200], ['Juicio en primera instancia', 3, 46000], ['Ejecución y lanzamiento', 1, 13800]];
+  var EXTRA = [['Apelación', 1, 17500], ['Amparo', 1, 21000]];
   var imp = function (e, renta) { return Math.max(e[2], Math.round(e[1] * (renta || 0) / 50) * 50); };
   function litigio() {
     var renta = leer($('lRenta').value), curso = $('lEtapa').value === 'curso', soy = $('lSoy').value;
     var filas = ETAPAS.slice();
-    if (curso) { filas = [['Revisión del expediente en curso', 0, 5000]].concat(filas.slice(2)); }
+    if (curso) { filas = [['Revisión del expediente en curso', 0, 5800]].concat(filas.slice(2)); }
     var tb = $('lFilas'), total = 0;
     tb.textContent = '';
     filas.forEach(function (e) {
