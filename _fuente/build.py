@@ -403,7 +403,7 @@ MG_FOOTER = (f'<footer class="foot band"><div class="wrap">'
 
 
 def mg_doc(title, desc, body, extra_head=""):
-    h = head(title, desc).replace("og-mr-200.png", "og-mgrent-200.png")
+    h = head(title, desc).replace("og-mr-200.png", "og-mgrent-200.png").replace('<link rel="icon" href="assets/favicon.png">', '<link rel="icon" href="assets/favicon-mg.png"><link rel="apple-touch-icon" href="assets/apple-touch-mg.png">')
     return ('<!doctype html>\n<html lang="es-MX">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             + h + extra_head + '</head>\n<body class="mgsite">\n' + mg_header() + body + MG_FOOTER + WA_FLOTANTE + '</body>\n</html>\n')
