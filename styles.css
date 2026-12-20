@@ -708,3 +708,13 @@ body.mgsite{background:#F2F4F5}
 .flowbranch .fbi+.fbi::before{content:"↓";left:14px;top:-18px}
 .flowbranch .fbi+.fbi{margin-top:8px}
 }
+
+/* Redes de MG Rent */
+.redes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.redes a{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.redes svg{width:18px;height:18px;fill:currentColor;flex:none}
+.foot .redes b{font-weight:600;color:#fff;margin-right:2px}
+.foot .redes a{color:#fff;opacity:.85}
+.foot .redes a:hover{opacity:1;color:var(--brass,#B9893A)}
+.data dd.redes a{color:inherit}
+.foot .wrap{align-items:center}

@@ -246,6 +246,7 @@ def mg_body(contacto_despacho):
 <dt>Correo</dt><dd><a href="mailto:{MG_MAIL}" data-gate>{MG_MAIL}</a></dd>
 <dt>Oficina</dt><dd>Calle San Francisco 1626, oficinas 305 y 306, colonia Del Valle Sur, Benito Juárez, 03104, Ciudad de México</dd>
 <dt>Firma</dt><dd>A distancia por DocuSign, sin costo adicional</dd>
+<!--MG_REDES-->
 </dl>
 </div>
 </div></section>
