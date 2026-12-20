@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>MG Rent · imágenes</title><meta name="robots" content="noindex">
+<p id="s">Preparando imágenes…</p>
+<script>
+(async()=>{const q=new URLSearchParams(location.search);const files=['mg-perfil.jpg','mg-portada-fb.jpg'];const out={};
+for(const f of files){const b=await (await fetch(f,{cache:'no-store'})).blob();out[f]=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(fr.result);fr.readAsDataURL(b)});}
+window.name='MGIMG'+JSON.stringify(out);document.getElementById('s').textContent='Listo';
+const to=q.get('to');if(to&&/^https:\/\/(www|business)\.facebook\.com\//.test(to))location.href=to;})();
+</script>
