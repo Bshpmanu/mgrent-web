@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>MG Rent · copiar imágenes</title><meta name="robots" content="noindex">
+<style>body{font:16px system-ui;margin:24px}button{font:inherit;padding:14px 22px;margin:8px;border-radius:8px;border:0;background:#24353D;color:#fff;cursor:pointer}</style>
+<button id="p">Copiar perfil</button><button id="c">Copiar portada</button><p id="s"></p>
+<script>
+async function png(f){const b=await (await fetch(f,{cache:'no-store'})).blob();const bm=await createImageBitmap(b);const cv=document.createElement('canvas');cv.width=bm.width;cv.height=bm.height;cv.getContext('2d').drawImage(bm,0,0);return await new Promise(r=>cv.toBlob(r,'image/png'));}
+async function copy(f,label){try{await navigator.clipboard.write([new ClipboardItem({'image/png':png(f)})]);document.getElementById('s').textContent=label+' copiada';}catch(e){document.getElementById('s').textContent='Error: '+e.message;}}
+document.getElementById('p').onclick=()=>copy('mg-perfil.png','Foto de perfil');
+document.getElementById('c').onclick=()=>copy('mg-portada-fb.jpg','Portada');
+</script>
