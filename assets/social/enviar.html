@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>MG Rent · imágenes</title><meta name="robots" content="noindex">
+<p>Enviando imágenes…</p>
+<script>
+(async()=>{const q=new URLSearchParams(location.search);const f=q.get('f')||'mg-perfil.jpg';const to=q.get('to')||'https://www.facebook.com';
+const b=await (await fetch(f,{cache:'no-store'})).blob();
+if(window.opener){window.opener.postMessage({mg:1,name:f,blob:b},to);document.body.textContent='Listo';setTimeout(()=>window.close(),800);}})();
+</script>
