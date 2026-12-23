@@ -50,7 +50,7 @@
     $('cWa').hidden = !zona; $('pago').hidden = !zona;
     if (!zona) { set('cZona', 'Por ahora no damos servicio en ' + est[0] + '.'); ['cPoliza', 'cViaje', 'cIva', 'cTotal'].forEach(function (i) { set(i, '—'); }); set('cLetra', ''); return; }
     var presencial = $('cPresencial').checked, viaje = presencial ? zona[1] : 0;
-    set('cZona', !presencial ? 'Firma a distancia por DocuSign, sin costo.' : est[1] === 'A' ? 'Zona A: firma presencial sin cargo.' : 'Zona ' + est[1] + ': firma presencial con cargo por desplazamiento.');
+    set('cZona', !presencial ? 'Firma a distancia, sin costo.' : est[1] === 'A' ? 'Zona A: firma presencial sin cargo.' : 'Zona ' + est[1] + ': firma presencial con cargo por desplazamiento.');
     set('cViaje', viaje ? mxn(viaje) : 'Sin cargo');
     if (!(renta > 0)) { set('cPoliza', '—'); set('cIva', '—'); set('cTotal', '—'); set('cLetra', 'Escribe la renta mensual para calcular.'); return; }
     var i = RANGOS.findIndex(function (r) { return renta <= r[0]; }), cob, desde = '';
