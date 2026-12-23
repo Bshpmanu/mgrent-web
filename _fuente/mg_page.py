@@ -23,20 +23,11 @@ SERVICIOS = [
 ]
 
 INCLUYE = [
-    "Contrato de arrendamiento redactado en favor del propietario, con coarrendatario solidario.",
-    "Seguimiento por teléfono, correo y en persona.",
-    "Cobranza extrajudicial de rentas, mantenimiento y servicios.",
-    "Negociación de la desocupación o del pago, con convenio por escrito.",
-    "Mediación y conciliación con el inquilino.",
-    "Demanda o contestación, y todos los escritos del juicio.",
-    "Recurso de apelación y juicio de amparo.",
-    "Recuperación del inmueble por falta de pago, vencimiento, uso distinto, subarriendo o abandono.",
-    "Cobro judicial de rentas, servicios, mantenimiento y daños al inmueble.",
-    "Ejecución de la sentencia y lanzamiento.",
-    "Atención de embargos y diligencias en el inmueble por demandas contra el inquilino.",
-    "Asesoría para acreditar tu buena fe ante un procedimiento de extinción de dominio por actos del inquilino.",
-    "Aviso previo de cada gasto e informe de cada etapa del juicio.",
-    "Sin comisión sobre las rentas que recuperemos.",
+    "Contrato de arrendamiento en favor del propietario, con coarrendatario solidario, y seguimiento por teléfono, correo y en persona.",
+    "Cobranza extrajudicial, negociación y mediación con el inquilino, con convenio por escrito.",
+    "El juicio completo: demanda o contestación, apelación y amparo, para recuperar el inmueble y cobrar rentas, servicios, mantenimiento y daños.",
+    "Ejecución de la sentencia y lanzamiento, atención de embargos y diligencias en el inmueble, y asesoría ante una extinción de dominio por actos del inquilino.",
+    "Aviso previo de cada gasto, informe de cada etapa y ninguna comisión sobre las rentas que recuperemos.",
 ]
 
 TABULADOR = [("Hasta $5,000.00", "$3,500.00"), ("$5,000.01 a $10,000.00", "$4,000.00"), ("$10,000.01 a $15,000.00", "$4,600.00"),
@@ -59,14 +50,9 @@ LITIGIO = [("Revisión del caso y estrategia", "$2,900.00, abonable a los honora
 FAQ = [
     ("¿La póliza cubre más de un juicio?", "No. Cubre los honorarios de un litigio derivado del incumplimiento del contrato: la demanda o la contestación, los recursos, el amparo relacionado y la ejecución, con el lanzamiento y el cobro de rentas, servicios y daños. Un segundo juicio, los juicios de terceros, la extinción de dominio y los procedimientos penales, fiscales o administrativos se cotizan aparte."),
     ("¿Qué gastos no incluye?", "La póliza cubre honorarios. Los gastos los paga el propietario: copias simples y certificadas, derechos y certificados, notario o corredor, edictos, peritos y traductores, fianzas, cerrajero, cargadores, mudanza y bodega en el lanzamiento, reparaciones y costas. Antes de cada actuación te avisamos el monto estimado."),
-    ("¿Por qué piden la escritura?", "Para demandar hay que acreditar la propiedad. Necesitamos copia de la escritura o título con sus datos de inscripción en el Registro Público de la Propiedad, a más tardar con el aviso del incumplimiento. Sin ella no podemos presentar la demanda."),
     ("¿Puedo contratar la póliza si ya tengo un problema con mi inquilino?", "No. La póliza es preventiva y cubre solo incumplimientos posteriores a su contratación. Si ya hay rentas vencidas o un juicio, lo atendemos como litigio, con el presupuesto de abajo."),
     ("¿Cuánto dura la cobertura?", "El plazo del contrato de arrendamiento más treinta días naturales. Si el juicio empieza en ese plazo, lo llevamos hasta el final aunque la póliza venza. Cada renovación lleva una póliza nueva."),
     ("¿Cómo aviso si mi inquilino incumple?", f"Por correo a {MG_MAIL}, dentro de los diez días naturales siguientes al incumplimiento, con la descripción de lo ocurrido y el folio de tu póliza."),
-    ("¿Quién paga la póliza?", "El propietario, en un solo pago a la firma, más IVA. El costo no puede trasladarse al inquilino."),
-    ("¿Garantizan el resultado del juicio?", "Ningún abogado puede garantizar una sentencia ni cuánto tarda un tribunal. Nos obligamos a llevar tu asunto con la diligencia de un despacho, desde la demanda hasta la ejecución."),
-    ("¿Atienden a inquilinos?", "Sí: depósitos no devueltos, reparaciones que corresponden al arrendador, desalojos o cortes de servicios sin orden judicial y cobros contrarios al contrato o a la ley."),
-    ("¿Atienden locales y oficinas?", "La póliza es para inmuebles de uso habitacional. Para locales y oficinas redactamos contratos y litigamos con una cotización por separado."),
     ("¿Qué pasa con la Ley de Rentas Justas?", "El Congreso de la Ciudad de México la aprobó el 16 de diciembre de 2026, pero todavía no aplica: falta que se publique y, después, corren 180 días para que entre en vigor. Nuestros contratos nuevos ya siguen sus reglas y tu póliza sigue funcionando igual. Si tu contrato vence pronto, escríbenos antes de renovar."),
 ]
 
@@ -90,12 +76,12 @@ def mg_body(contacto_despacho):
 <h1>Tu arrendamiento, con abogados del contrato al juicio</h1>
 <p class="lead">MG Rent es el área de arrendamientos de Morales Rossbach. Contratos, investigación de inquilinos, póliza jurídica y litigio cuando alguien no cumple, para propietarios e inquilinos.</p>
 <div class="cta"><a class="btn solid" href="#cotizar">Cotizar mi póliza</a><a class="btn ghost" href="#litigio">Ya tengo un incumplimiento</a></div>
-<div class="facts"><span>Póliza desde $3,000.00 + IVA</span><span>Firma a distancia por DocuSign</span><span>Sin comisión sobre rentas</span></div>
+<div class="facts"><span>Póliza desde $3,500.00 + IVA</span><span>Firma a distancia por DocuSign</span><span>Sin comisión sobre rentas</span></div>
 </div>
 </div></section>
 
 <nav class="subnav" aria-label="En esta página"><div class="wrap">
-<a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#incluye">Qué incluye</a><a href="#saber">Lo que debes saber</a><a href="#ley">Nueva ley</a><a href="#cotizar">Precios</a><a href="#zonas">Cobertura</a><a href="#litigio">Litigio</a><a href="#preguntas">Preguntas</a><a href="#mgcontacto">Contacto</a>
+<a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#incluye">Qué incluye</a><a href="#saber">Lo que debes saber</a><a href="#cotizar">Precios</a><a href="#zonas">Cobertura</a><a href="#litigio">Litigio</a><a href="#preguntas">Preguntas</a><a href="#mgcontacto">Contacto</a>
 </div></nav>
 
 <section class="band" id="servicios"><div class="wrap">
@@ -124,30 +110,28 @@ def mg_body(contacto_despacho):
 <section class="mg band" id="incluye"><div class="wrap single">
 <h2>Lo que incluye tu póliza</h2>
 <p class="lead">Todo dentro de un litigio por póliza, durante el plazo del contrato y treinta días más.</p>
-<ol class="incl">{incl}</ol>
+<ul class="incl">{incl}</ul>
 </div></section>
 
 <section class="band" id="saber"><div class="wrap">
 <h2>Lo que debes saber</h2>
-<p class="lead">Cuatro reglas de la póliza, explicadas antes de firmar.</p>
-<div class="grid4 know">
-<article><span class="k">1</span><h3>Un litigio</h3><p>La póliza cubre los honorarios de un juicio completo. Otros juicios se cotizan aparte.</p></article>
-<article><span class="k">2</span><h3>Gastos aparte</h3><p>Copias certificadas, derechos, edictos, peritos, fianzas, cerrajero y cargadores del lanzamiento los paga el propietario.</p></article>
-<article><span class="k">3</span><h3>Escritura obligatoria</h3><p>Para demandar necesitamos copia de tu título de propiedad con datos del Registro Público.</p></article>
-<article><span class="k">4</span><h3>Pago único</h3><p>Se paga una vez, a la firma, más IVA. Cada renovación lleva una póliza nueva.</p></article>
+<div class="two saber">
+<div>
+<h3>Las reglas de la póliza</h3>
+<ul class="reglas">
+<li><b>Un litigio.</b> Cubre los honorarios de un juicio completo; otros juicios se cotizan aparte.</li>
+<li><b>Gastos aparte.</b> Copias certificadas, derechos, edictos, peritos, fianzas, cerrajero y cargadores del lanzamiento los paga el propietario.</li>
+<li><b>Escritura.</b> Para demandar necesitamos copia de tu título de propiedad con los datos del Registro Público.</li>
+<li><b>Pago único.</b> Lo paga el propietario una sola vez, a la firma, más IVA. Cada renovación lleva una póliza nueva.</li>
+</ul>
 </div>
-</div></section>
-
-<section class="band" id="ley"><div class="wrap">
-<h2>La nueva ley de rentas y tu póliza</h2>
-<p class="lead">El Congreso de la Ciudad de México aprobó la Ley de Relaciones Inquilinarias y Rentas Justas, Razonables y Asequibles. Así te protegemos.</p>
-<div class="grid4 know">
-<article><span class="k">1</span><h3>Todavía no aplica</h3><p>Falta que se publique en la Gaceta Oficial; ya publicada, corren 180 días para que entre en vigor. Mientras, todo sigue igual.</p></article>
-<article><span class="k">2</span><h3>Contratos ya adaptados</h3><p>Los contratos nuevos siguen sus reglas: una sola garantía, sin cobros al inquilino y aumentos anuales hasta la inflación, para que no se caigan cuando la ley entre en vigor.</p></article>
-<article><span class="k">3</span><h3>Tu póliza sigue igual</h3><p>Si tienes una póliza vigente, sigue cubriendo un juicio completo si tu inquilino no paga o no entrega el inmueble.</p></article>
-<article><span class="k">4</span><h3>Registro de tu contrato</h3><p>Cuando opere el registro digital de la Ciudad de México, inscribimos tu contrato por ti.</p></article>
-</div>
+<div id="ley">
+<h3>La nueva ley de rentas</h3>
+<p>El Congreso de la Ciudad de México aprobó la Ley de Relaciones Inquilinarias y Rentas Justas, Razonables y Asequibles. Todavía no aplica: falta que se publique en la Gaceta Oficial y, después, corren 180 días para que entre en vigor.</p>
+<p>Nuestros contratos nuevos ya siguen sus reglas (una sola garantía, sin cobros al inquilino y aumentos anuales hasta la inflación) y, cuando opere el registro digital, inscribimos tu contrato por ti. Si tienes una póliza vigente, sigue cubriendo un juicio completo.</p>
 <p class="note">¿Tu contrato vence pronto? Escríbenos antes de renovar. Esta información es general; las reglas pueden ajustarse cuando se publique la ley y cada contrato se revisa en lo particular.</p>
+</div>
+</div>
 </div></section>
 
 <section class="band pricing" id="cotizar"><div class="wrap">
@@ -219,12 +203,6 @@ def mg_body(contacto_despacho):
 <a class="btn dark" id="lWa" href="https://wa.me/{MG_WA_NUM}" data-gate>Contar mi caso por WhatsApp</a>
 <p class="note">Estimado, más IVA. Un abogado lo confirma al revisar tu contrato y documentos.</p>
 </div>
-</div></section>
-
-<section class="photo stats band" aria-label="Respaldo del despacho"><div class="wrap">
-<p class="eyebrow">Respaldo de despacho</p>
-<p class="statq">El área de arrendamientos de Morales Rossbach Asociados.</p>
-<dl class="nums"><div><dd>20</dd><dt>años de práctica en litigio civil y mercantil</dt></div><div><dd>+90 %</dd><dt>de nuestros litigios se resuelven en audiencia preliminar o de conciliación</dt></div></dl>
 </div></section>
 
 <section class="band" id="preguntas"><div class="wrap single">

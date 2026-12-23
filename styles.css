@@ -718,3 +718,21 @@ body.mgsite{background:#F2F4F5}
 .foot .redes a:hover{opacity:1;color:var(--brass,#B9893A)}
 .data dd.redes a{color:inherit}
 .foot .wrap{align-items:center}
+
+/* Menos plantilla: títulos en serif, listas sin numerar, enlaces discretos */
+:root{--titulos:"Newsreader",Georgia,serif}
+h1,h2,.mgsite h1,.mgsite h2{font-family:var(--titulos);font-weight:500;letter-spacing:-.01em;line-height:1.1}
+h2{font-size:clamp(30px,3.6vw,42px)}
+.incl li{grid-template-columns:22px minmax(0,1fr)}
+.incl li::before,.mgsite .incl li::before{content:"—";font-family:inherit;font-size:16px}
+.saber{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:22px}
+.saber h3{font-size:21px;margin-bottom:12px}
+.reglas{list-style:none;margin:0;padding:0}
+.reglas li{padding:12px 0;border-top:1px solid var(--line)}
+.reglas li b{font-weight:600}
+.saber p{margin:0 0 14px}
+@media(max-width:760px){.saber{grid-template-columns:minmax(0,1fr);gap:28px}}
+.mas summary,.grid4 .sec .more{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px}
+.mas summary::after{content:"";display:none}
+h1,h2,.mgsite h1,.mgsite h2{font-weight:400;letter-spacing:-.015em}
+h2{font-size:clamp(32px,3.8vw,46px)}
