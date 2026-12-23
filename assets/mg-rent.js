@@ -101,3 +101,17 @@
     $('lRenta').addEventListener('blur', fmt); litigio();
   }
 })();
+
+/* Celular: cada sección se despliega al tocar su título */
+(function () {
+  if (!window.matchMedia || !matchMedia('(max-width:600px)').matches) return;
+  ['servicios', 'como', 'incluye', 'saber', 'zonas', 'litigio', 'preguntas'].forEach(function (id) {
+    var s = document.getElementById(id); if (!s) return;
+    var h = s.querySelector('h2'); if (!h) return;
+    s.classList.add('plegable', 'plegado'); h.setAttribute('role', 'button'); h.tabIndex = 0;
+    h.addEventListener('click', function () { s.classList.toggle('plegado'); });
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () { var t = document.getElementById(a.hash.slice(1)); if (t) t.classList.remove('plegado'); });
+  });
+})();

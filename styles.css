@@ -736,3 +736,11 @@ h2{font-size:clamp(30px,3.6vw,42px)}
 .mas summary::after{content:"";display:none}
 h1,h2,.mgsite h1,.mgsite h2{font-weight:400;letter-spacing:-.015em}
 h2{font-size:clamp(32px,3.8vw,46px)}
+@media(max-width:600px){
+.plegado .wrap *:not(h2):not(h2 *):not(:has(h2)){display:none}
+.plegable h2{cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:0}
+.plegable h2::after{content:"+";font-family:"Public Sans",sans-serif;font-size:22px;font-weight:400}
+.plegable:not(.plegado) h2{margin-bottom:12px}
+.plegable:not(.plegado) h2::after{content:"–"}
+section.plegado.band{padding-top:26px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+}

@@ -229,7 +229,7 @@ def mg_body(contacto_despacho):
 </div>
 </div></section>
 </main>
-<script src="assets/mg-rent.js?v=2027a" defer></script>
+<script src="assets/mg-rent.js?v=2027b" defer></script>
 <script src="assets/sitio.js" defer></script>
 """
 
